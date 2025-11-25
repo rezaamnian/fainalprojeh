@@ -17,7 +17,7 @@ router.push('/')
   return (
     <div className='ln'>
       <div className='login1'>
-        <div className='heeadersignup'>
+        <div className='heeaderlogin2'>
              <h1 className='h1'>ورود</h1>
         </div>
         <form >
